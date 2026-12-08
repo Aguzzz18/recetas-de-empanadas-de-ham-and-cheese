@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Empanadas de jamón y queso</title>
+  <style>
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: #fff4e5;
+      color: #34251f;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+    }
+    header {
+      background: #f5c66a;
+      padding: 24px 18px;
+      text-align: center;
+      border-bottom: 5px solid #e49b35;
+    }
+    header h1 { margin: 0; color: #76351f; font-size: clamp(2rem, 5vw, 3.2rem); }
+    header p { margin: 6px 0 14px; }
+    .redes { display:flex; justify-content:center; gap:10px; flex-wrap:wrap; }
+    .redes span {
+      display:inline-flex; align-items:center; justify-content:center;
+      width:43px; height:43px; border-radius:50%;
+      background:#fffaf1; color:#71391f; border:2px solid #d88c2e;
+      font-size:21px; font-weight:bold;
+    }
+    nav {
+      background:#8b4328; padding:11px 10px;
+      display:flex; justify-content:center; flex-wrap:wrap; gap:8px;
+    }
+    nav a {
+      color:white; text-decoration:none; padding:7px 12px;
+      border-radius:5px; font-weight:bold;
+    }
+    nav a:hover { background:#ad6037; }
+    main { max-width:1050px; margin:auto; padding:22px 16px; }
+    h2 { color:#8b4328; }
+    .intro { text-align:center; max-width:760px; margin:12px auto 24px; }
+    .intro h2 { margin-bottom:5px; }
+    .galeria {
+      display:grid; grid-template-columns:repeat(3,1fr); gap:12px;
+      margin:20px 0 28px;
+    }
+    .galeria img {
+      width:100%; height:220px; object-fit:cover;
+      border:4px solid white; border-radius:10px;
+    }
+    .dos-columnas { display:grid; grid-template-columns: .9fr 1.3fr; gap:18px; }
+    .caja {
+      background:white; padding:20px; border:2px solid #f0d4ad;
+      border-radius:10px; margin-bottom:20px;
+    }
+    .caja h2 { margin-top:0; border-bottom:2px solid #f5c66a; padding-bottom:7px; }
+    li { padding:3px 0; }
+    .consejo { background:#fff0c9; border-left:6px solid #e49b35; padding:16px 20px; border-radius:7px; }
+    .foto-grande { width:100%; max-height:360px; object-fit:cover; border-radius:10px; margin:20px 0; }
+    .redes-contacto { display:flex; justify-content:center; gap:12px; flex-wrap:wrap; margin-top:15px; }
+    .redes-contacto span {
+      background:#8b4328; color:white; padding:9px 14px;
+      border-radius:6px; font-weight:bold;
+    }
+    .video-grid { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+    .video-card { background:white; padding:14px; border:2px solid #f0d4ad; border-radius:10px; }
+    .video-card h3 { color:#8b4328; margin-top:0; }
+    .video-frame { position:relative; width:100%; aspect-ratio:16/9; overflow:hidden; border-radius:8px; background:#222; }
+    .video-frame iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
+    .video-link, .map-link { color:#8b4328; font-weight:bold; }
+    .mapa { background:white; border:2px solid #f0d4ad; border-radius:10px; padding:18px; margin-top:22px; }
+    .mapa h2 { text-align:center; margin-top:0; }
+    .mapa p { text-align:center; }
+    .map-frame { width:100%; height:300px; border:0; border-radius:8px; }
+    .map-link { display:block; text-align:center; margin-top:10px; }
+    footer { background:#8b4328; color:white; text-align:center; padding:22px 15px; margin-top:30px; }
+    footer h2 { color:#ffe0a1; margin-top:0; }
+    @media (max-width:700px) {
+      .galeria { grid-template-columns:1fr 1fr; }
+      .galeria img { height:170px; }
+      .dos-columnas, .video-grid { grid-template-columns:1fr; }
+      .map-frame { height:260px; }
+    }
+    @media (max-width:420px) {
+      .galeria { grid-template-columns:1fr; }
+      .galeria img { height:220px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🥟 Empanadas de jamón y queso</h1>
+    <p>Una receta fácil, rica y para compartir</p>
+    <div class="redes" aria-label="Redes y contacto">
+      <span role="img" aria-label="WhatsApp">◉</span>
+      <span role="img" aria-label="Instagram">◎</span>
+      <span role="img" aria-label="Facebook">f</span>
+      <span role="img" aria-label="YouTube">▶</span>
+    </div>
+  </header>
+
+  <nav>
+    <a href="#ingredientes">Ingredientes</a>
+    <a href="#preparacion">Preparación</a>
+    <a href="#consejos">Consejos</a>
+    <a href="#fotos">Fotos</a>
+    <a href="#videos">Videos</a>
+    <a href="#ubicacion">Ubicación</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <main>
+    <section class="intro">
+      <h2>¡Bienvenidos!</h2>
+      <p>En esta página te mostramos cómo preparar unas empanadas de jamón y queso, con masa dorada y un relleno suave y cremoso. ¡Manos a la obra!</p>
+    </section>
+
+    <section style="text-align:center; margin:18px auto 26px;">
+      <audio controls preload="none">
+        <source src="ruta-1-pokemon.mp3" type="audio/mpeg">
+        Tu navegador no puede reproducir este audio.
+      </audio>
+    </section>
+
+    <section class="galeria" id="fotos" aria-label="Fotos de empanadas de jamón y queso">
+      <img src="https://cloudfront-us-east-1.images.arcpublishing.com/artear/5Y6JQISSU5CHNDX6XJGSQUNB6Y.jpg" alt="Empanadas de jamón y queso recién horneadas">
+      <img src="https://images.tcdn.com.br/img/img_prod/691079/empanada_jamn_y_queso_3_20251114143625_b9c22ba2507f.jpg" alt="Empanada abierta con jamón y queso derretido">
+      <img src="https://www.larotiserialujan.com.ar/assets/img/menu/platos/empanadas-04.jpg" alt="Empanadas fritas de jamón y queso">
+    </section>
+
+    <section class="dos-columnas">
+      <div class="caja" id="ingredientes">
+        <h2>Ingredientes</h2>
+        <ul>
+          <li>12 tapas para empanadas</li>
+          <li>250 g de jamón cocido</li>
+          <li>250 g de queso mozzarella o cremoso</li>
+          <li>1 huevo para pintar</li>
+          <li>Orégano y pimienta a gusto</li>
+        </ul>
+      </div>
+      <div class="caja" id="preparacion">
+        <h2>Preparación</h2>
+        <ol>
+          <li>Cortar el jamón y el queso en cubitos pequeños.</li>
+          <li>Colocarlos en un recipiente y mezclarlos.</li>
+          <li>Agregar orégano y pimienta a gusto.</li>
+          <li>Poner un poco de relleno en el centro de cada tapa.</li>
+          <li>Humedecer los bordes, cerrar las empanadas y hacer el repulgue.</li>
+          <li>Colocarlas en una placa para horno y pintarlas con huevo batido.</li>
+          <li>Hornear a 200 °C durante 15 a 20 minutos, hasta que estén doradas.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="consejo" id="consejos">
+      <h2>Consejos para que salgan ricas</h2>
+      <p>No pongas demasiado relleno para que las empanadas no se abran. Cerrá bien los bordes y, si usás queso cremoso, dejalo un rato en la heladera antes de armar las empanadas.</p>
+    </section>
+
+    <img class="foto-grande" src="https://laschimichurri.com/cdn/shop/files/Jamon_y_Queso.png?v=1764690534&width=900" alt="Empanada de jamón y queso cortada para mostrar el relleno">
+
+    <section id="videos">
+      <h2>Videos de YouTube</h2>
+      <p>Mirá estos videos para conocer otras formas de preparar empanadas de jamón y queso.</p>
+      <div class="video-grid">
+        <article class="video-card">
+          <h3>Empanadas de jamón y queso</h3>
+          <div class="video-frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/rRZ2HysN9m4" title="Video de empanadas de jamón y queso" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          </div>
+          <a class="video-link" href="https://www.youtube.com/watch?v=rRZ2HysN9m4" target="_blank" rel="noopener">Ver en YouTube</a>
+        </article>
+        <article class="video-card">
+          <h3>Otra receta de empanadas</h3>
+          <div class="video-frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/OfFv4YDgK3Y" title="Video de receta de empanadas de jamón y queso" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          </div>
+          <a class="video-link" href="https://www.youtube.com/watch?v=OfFv4YDgK3Y" target="_blank" rel="noopener">Ver en YouTube</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="mapa" id="ubicacion">
+      <h2>¿Dónde conseguir empanadas?</h2>
+      <p><strong>Tienda de Empanadas</strong><br>Ayacucho 1221, Recoleta, Ciudad Autónoma de Buenos Aires.</p>
+      <iframe class="map-frame" src="https://maps.google.com/maps?q=Tienda%20de%20Empanadas%2C%20Ayacucho%201221%2C%20Buenos%20Aires%2C%20Argentina&z=16&output=embed" title="Ubicación de Tienda de Empanadas en Buenos Aires" loading="lazy" allowfullscreen></iframe>
+      <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Tienda+de+Empanadas+Ayacucho+1221+Buenos+Aires" target="_blank" rel="noopener">Ver ubicación en Google Maps</a>
+    </section>
+
+    <section class="caja" id="contacto" style="text-align:center; margin-top:22px;">
+      <h2>Contacto y redes</h2>
+      <p>Encontranos también en nuestras redes sociales:</p>
+      <div class="redes-contacto">
+        <span>◉ WhatsApp</span>
+        <span>◎ Instagram</span>
+        <span>f Facebook</span>
+        <span>▶ YouTube</span>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <h2>¡Gracias por visitarnos!</h2>
+    <p>Empanadas de jamón y queso · Una receta para compartir</p>
+  </footer>
+
+
+</body>
+</html>
